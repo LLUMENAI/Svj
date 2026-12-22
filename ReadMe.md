@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Shumaisul Islam — FuzzyKernel" width="100%" />
+  <img src="./profile-banner.svg" alt="FuzzyKernel" width="100%" />
 </p>
 
 <p align="center">
