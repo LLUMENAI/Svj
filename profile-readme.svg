@@ -84,7 +84,7 @@
       <circle cx="32" cy="18" r="4" fill="#f59e0b" fill-opacity="0.85" />
       <circle cx="46" cy="18" r="4" fill="#22c55e" fill-opacity="0.85" />
       <text x="18" y="46" class="font-mono" font-size="11.5" fill="#64748b">$ whoami</text>
-      <text x="18" y="66" class="font-mono" font-size="12" fill="#38bdf8">fuzzykernel.dev</text>
+      <text x="18" y="66" class="font-mono" font-size="12" fill="#38bdf8">fuzzykernelAI</text>
       <text x="18" y="88" class="font-mono" font-size="11.5" fill="#64748b">$ focus</text>
       <text x="18" y="106" class="font-mono" font-size="12" fill="#2dd4bf">LLMs • WebGL • Cloud</text>
     </g>
@@ -97,7 +97,7 @@
     <rect x="0" y="30" width="1080" height="84" rx="12" fill="url(#card-bg)" stroke="#334155" stroke-opacity="0.7" stroke-width="1" />
     <text x="26" y="65" class="font-sans" font-size="16" fill="#e2e8f0">
       Building full-stack AI applications, browser-based 3D experiences, and developer tools under
-      <tspan font-weight="700" fill="#38bdf8">FuzzyKernel</tspan>.
+      <tspan font-weight="700" fill="#38bdf8">FuzzyKernelAI</tspan>.
     </text>
     <text x="26" y="92" class="font-sans" font-size="15.5" fill="#94a3b8">
       Focused on clean dark-mode interfaces, practical LLM architectures, and shipping live prototypes on zero-cost cloud infrastructure.
@@ -224,5 +224,5 @@
     </g>
   </g>
 
-  <text x="1140" y="1016" text-anchor="end" class="font-mono" font-size="11.5" fill="#475569">FuzzyKernel • Adrish Mondal</text>
+  <text x="1140" y="1016" text-anchor="end" class="font-mono" font-size="11.5" fill="#475569">FuzzyKernelAI • Adrish Mondal</text>
 </svg>
